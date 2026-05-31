@@ -30,7 +30,7 @@
       "Android device: " + (device || "Not provided"),
       "Testing interests: " + (notes || "Not provided"),
       "",
-      "I understand Jamie's Food Tracker is in private beta and Android only."
+      "I understand Jamie's Food Tracker is in private beta, Android only, and testing Premium at $2.99/month with AI logging included with fair use."
     ].join("\n");
 
     var mailto =

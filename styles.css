@@ -205,6 +205,8 @@ h3 {
 }
 
 .signup-section,
+.positioning-section,
+.pricing-section,
 .preview-section,
 .steps-section,
 .features-section {
@@ -215,6 +217,67 @@ h3 {
 
 .signup-section {
   scroll-margin-top: 24px;
+}
+
+.positioning-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.positioning-grid article {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.positioning-grid p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+.pricing-card {
+  align-items: center;
+  background: var(--accent);
+  border-radius: 8px;
+  color: #ffffff;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 320px);
+  padding: clamp(24px, 5vw, 44px);
+}
+
+.pricing-card .eyebrow,
+.pricing-card p {
+  color: #ffffff;
+}
+
+.pricing-card h2 {
+  max-width: 700px;
+}
+
+.pricing-card p {
+  margin-bottom: 0;
+  opacity: 0.92;
+}
+
+.price-box {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.price {
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.price span {
+  font-size: 1rem;
+  font-weight: 800;
 }
 
 .signup-layout {
@@ -591,7 +654,9 @@ footer nav {
 
   .steps-grid,
   .feature-list,
-  .signup-layout {
+  .signup-layout,
+  .positioning-grid,
+  .pricing-card {
     grid-template-columns: 1fr;
   }
 }
@@ -612,6 +677,8 @@ footer nav {
   }
 
   .signup-section,
+  .positioning-section,
+  .pricing-section,
   .preview-section,
   .steps-section,
   .features-section {
