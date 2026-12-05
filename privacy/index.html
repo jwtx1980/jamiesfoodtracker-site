@@ -66,11 +66,11 @@
           credentials and approve that assistant. It can request meal times, food names and portions,
           nutrient totals and current nutrition targets. It can save and correct manual meals.
           JFT accepts the nutrition values supplied and charges zero estimation credits.</p>
-        <p>One diary connection lets your chosen assistant read your own JFT records, including account and credit history, meals and photos, nutrition goals, weight history, water, fasting, activity, watch readings, dose plans, shot logs, check-ins and notes. JFT 1.1.96 and later syncs the entries stored on your phone, including readings from Android Health Connect, to your existing JFT account while it is open. Your JFT password and sign-in tokens stay inside JFT. Existing connections keep their earlier access until you choose Connect diary. This feature is for the account holder's personal diary.</p>
+        <p>One diary connection lets your chosen assistant read your own JFT records, including account and credit history, meals, nutrition goals, weight history, water, fasting, activity, watch readings, dose plans, shot logs, check-ins and notes. JFT 1.1.96 and later syncs the entries stored on your phone, including readings from Android Health Connect, to your existing JFT account while it is open. Your JFT password and sign-in tokens stay inside JFT. Existing connections keep their earlier access until you choose Connect diary. This feature is for the account holder's personal diary.</p>
         <p>JFT stores your diary in Supabase and uses Cloudflare for the connection. JFT records
           the connection, entry and time for assistant edits. An assistant may retain results under the
           provider's own privacy policy and chat settings. <a href="https://jft-ai-pilot.jwtx1980.workers.dev/connections">Disconnect an assistant</a>
-          to stop future reads and writes. Disconnecting the last full diary connection removes the phone diary copy and its photos from the server. Disconnecting the last assistant with weight access removes
+          to stop future reads and writes. Disconnecting the last full diary connection removes the phone diary copy from the server. Disconnecting the last assistant with weight access removes
           the shared weights and goal from JFT's server. Your phone keeps the originals. Use the
           provider's controls to manage copies already delivered to chats.
           <a href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a> ·
@@ -97,9 +97,8 @@
         <p>
           Photos submitted for meal estimates may be processed by our backend and
           AI service providers. Recent thumbnails may be stored on your device.
-          Server-side photo handling may change as the app develops, but photos
-          will only be used to provide app functionality, improve estimates,
-          support the user experience, or comply with legal obligations.
+          When you attach a meal photo to an estimate feedback report, JFT stores that attachment with the report.
+          JFT’s assistant integration excludes food photos from diary sync and assistant access.
         </p>
         <p>
           We do not sell your meal photos. We do not use your meal photos to
