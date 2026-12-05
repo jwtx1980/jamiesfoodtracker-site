@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connect your AI assistant | Jamie's Food Tracker</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="/">Jamie's Food Tracker</a>
+    <nav aria-label="Primary"><a href="/privacy/#assistants">Privacy</a><a href="/support/">Support</a></nav>
+  </header>
+  <main><article class="document">
+    <header><h1>Connect your AI assistant</h1>
+      <p>Use the same email and password you use in your JFT Profile. Sign in when JFT opens and choose <strong>Connect</strong>. Each assistant connects to your own diary.</p>
+    </header>
+    <h2>ChatGPT</h2>
+    <p><a href="https://chatgpt.com/plugins/plugin_asdk_app_6b146d2e8bd48191af0bfe1e5f262a9f">Open the private ChatGPT plugin</a> if your ChatGPT account has access. If it already shows the test diary, disconnect JFT in ChatGPT and reconnect using your own JFT Profile. The plugin has been tested on personal Pro.</p>
+    <p>With JFT 1.1.93 or later, opening the phone app after connecting syncs your manually entered weights and weight goal automatically. Try “What did I eat last week, and how has my weight changed?”</p>
+    <h2>Grok</h2>
+    <p>Open <a href="https://grok.com/connectors?_s=connectors">Grok Connect Apps</a>, select <strong>Add a custom connector</strong> and name it Jamie’s Food Tracker. Paste the server URL below, leave Headers empty and select <strong>Add MCP</strong>. Sign in when JFT opens.</p>
+    <p><code id="endpoint">https://jft-ai-pilot.jwtx1980.workers.dev/mcp</code>
+      <button id="copy" type="button">Copy URL</button> <span role="status" id="status"></span></p>
+    <p>Try “Show me what I ate yesterday and compare it with my nutrition targets.” Grok can add and correct meals. Personal Grok connections share food and nutrition targets only.</p>
+    <h2>Manage access</h2>
+    <p><a href="https://jft-ai-pilot.jwtx1980.workers.dev/connections">View or disconnect your assistants</a>. Review <a href="/privacy/#assistants">what JFT shares</a>. Other MCP assistants currently support synthetic testing only.</p>
+  </article></main>
+  <script>
+    document.getElementById('copy').addEventListener('click', async () => {
+      const status = document.getElementById('status');
+      try {
+        await navigator.clipboard.writeText(document.getElementById('endpoint').textContent);
+        status.textContent = 'Copied';
+      } catch {
+        status.textContent = 'Select the server URL above and copy it.';
+      }
+    });
+  </script>
+</body>
+</html>
