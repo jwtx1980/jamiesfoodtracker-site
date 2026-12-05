@@ -17,7 +17,9 @@
     <p><a href="https://chatgpt.com/plugins/plugin_asdk_app_6b146d2e8bd48191af0bfe1e5f262a9f">Open the private ChatGPT plugin</a> if your ChatGPT account has access. If it already shows the test diary, disconnect JFT in ChatGPT and reconnect using your own JFT Profile. The plugin has been tested on personal Pro.</p>
     <p>Open JFT 1.1.95 or later on your phone to sync your weigh-ins to your diary. ChatGPT can read weights from your scale through JFT, including their dates and sources. If you connected an earlier version, choose <strong>Include scale weights</strong> when JFT asks. Try “What did I eat last week, and how has my weight changed?”</p>
     <h2>Grok</h2>
-    <p>Open <a href="https://grok.com/connectors?_s=connectors">Grok Connect Apps</a>, select <strong>Add a custom connector</strong> and name it Jamie’s Food Tracker. Paste the server URL below, leave Headers empty and select <strong>Add MCP</strong>. Sign in when JFT opens.</p>
+    <p>In a personal Grok Bot chat, send this message and tap <strong>Authorize</strong> when the bot shows the connection card.</p>
+    <blockquote>Add a remote MCP connector named My JFT Diary to this bot using https://jft-ai-pilot.jwtx1980.workers.dev/mcp and show me the Authorize card here. Once I sign in, show me my last saved meal and when I ate it.</blockquote>
+    <p>On grok.com, open <a href="https://grok.com/connectors?_s=connectors">Grok Connect Apps</a>, select <strong>Add a custom connector</strong> and name it My JFT Diary. Paste the server URL below, leave Headers empty and select <strong>Add MCP</strong>. Sign in when JFT opens.</p>
     <p><code id="endpoint">https://jft-ai-pilot.jwtx1980.workers.dev/mcp</code>
       <button id="copy" type="button">Copy URL</button> <span role="status" id="status"></span></p>
     <p>Try “Show me what I ate yesterday and compare it with my nutrition targets.” Grok can add and correct meals. Personal Grok connections share food and nutrition targets only.</p>
