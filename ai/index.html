@@ -13,17 +13,14 @@
     <header><h1>Connect your AI assistant</h1>
       <p>Use the same email and password you use in your JFT Profile. Sign in when JFT opens and choose <strong>Connect</strong>. Each assistant connects to your own diary.</p>
     </header>
+    <p>If your assistant already sees only food or manual weights, <a href="https://jft-ai-pilot.jwtx1980.workers.dev/connections">open your JFT connections</a>, sign in and choose <strong>Connect diary</strong> next to that assistant. Your existing conversation can use the updated connection.</p>
+    <p>Open JFT 1.1.96 or later to sync entries saved on your phone. Your assistant can ask for meals, nutrients, weight history including scale readings, fasting, water, activity, watch readings, shot logs, dose plans, notes, photos and other diary records.</p>
     <h2>ChatGPT</h2>
-    <p><a href="https://chatgpt.com/plugins/plugin_asdk_app_6b146d2e8bd48191af0bfe1e5f262a9f">Open the private ChatGPT plugin</a> if your ChatGPT account has access. If it already shows the test diary, disconnect JFT in ChatGPT and reconnect using your own JFT Profile. The plugin has been tested on personal Pro.</p>
-    <p>Open JFT 1.1.95 or later on your phone to sync your weigh-ins to your diary. ChatGPT can read weights from your scale through JFT, including their dates and sources. If you connected an earlier version, choose <strong>Include scale weights</strong> when JFT asks. Try “What did I eat last week, and how has my weight changed?”</p>
+    <p><a href="https://chatgpt.com/plugins/plugin_asdk_app_6b146d2e8bd48191af0bfe1e5f262a9f">Open the private ChatGPT plugin</a> if it is available on your account, then sign in to JFT and choose <strong>Connect</strong>.</p>
     <h2>Grok</h2>
-    <p>In a personal Grok Bot chat, send this message and tap <strong>Authorize</strong> when the bot shows the connection card.</p>
-    <blockquote>Add a remote MCP connector named My JFT Diary to this bot using https://jft-ai-pilot.jwtx1980.workers.dev/mcp and show me the Authorize card here. Once I sign in, show me my last saved meal and when I ate it.</blockquote>
-    <p>If your personal bot already sees meals and asks you to turn on weight sharing, ask it to reconnect My JFT Diary. The JFT sign-in page lists the weights you enter manually and your weight goal. Choose <strong>Connect</strong> and open JFT on your phone to sync. Your bot can then read these dated entries. Imported scale readings are available in the ChatGPT connection.</p>
-    <p>On grok.com, open <a href="https://grok.com/connectors?_s=connectors">Grok Connect Apps</a>, select <strong>Add a custom connector</strong> and name it My JFT Diary. Paste the server URL below, leave Headers empty and select <strong>Add MCP</strong>. Sign in when JFT opens.</p>
-    <p><code id="endpoint">https://jft-ai-pilot.jwtx1980.workers.dev/mcp</code>
-      <button id="copy" type="button">Copy URL</button> <span role="status" id="status"></span></p>
-    <p>Try “Show me what I ate yesterday and compare it with my nutrition targets.” On grok.com the connection covers food and nutrition targets. Both Grok products can add and correct manual meals.</p>
+    <p>In a personal bot such as Health, send “Connect My JFT Diary at https://jft-ai-pilot.jwtx1980.workers.dev/mcp and show me the Authorize card.” Tap <strong>Authorize</strong> and sign in on JFT.</p>
+    <p>On grok.com, open <a href="https://grok.com/connectors?_s=connectors">Grok Connect Apps</a>, add a custom connector called My JFT Diary, paste the URL below and choose <strong>Add MCP</strong>. Leave Headers empty.</p>
+    <p><code id="endpoint">https://jft-ai-pilot.jwtx1980.workers.dev/mcp</code> <button id="copy" type="button">Copy URL</button> <span role="status" id="status"></span></p>
     <h2>Manage access</h2>
     <p><a href="https://jft-ai-pilot.jwtx1980.workers.dev/connections">View or disconnect your assistants</a>. Review <a href="/privacy/#assistants">what JFT shares</a>. Other MCP assistants currently support synthetic testing only.</p>
   </article></main>
